@@ -55,6 +55,7 @@ The SignNow REST API empowers users to deliver a seamless eSignature experience 
   * [Sample apps](#sample-apps)
   * [API documentation](#api-documentation)
   * [SignNow API Helper MCP](#signnow-api-helper-mcp)
+* [Ownership and disclaimer](#ownership-and-disclaimer)
 * [License](#license)
 
 ---
@@ -511,6 +512,14 @@ Read the [API documentation](https://docs.signnow.com/docs/signnow/welcome).
 ### SignNow API Helper MCP
 Connect your AI to access API docs, generate code for complex signing workflows, and troubleshoot integration errors automatically.
 [Access the API Helper MCP](https://github.com/signnow/sn-api-helper-mcp)
+
+---
+
+## Ownership and disclaimer
+
+This repository is owned and maintained by the SignNow Integrations team.
+
+This repository is maintained primarily for internal use. While we strive to keep our dependencies secure and up to date for our own requirements, this project is provided to the community "as is" without any warranties. Users who choose to fork or use this code in their own environments do so at their own risk and are responsible for their own security audits and dependency management. We disclaim all liability for any vulnerabilities or issues arising from third-party implementations.
 
 ---
 
